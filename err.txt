@@ -1,0 +1,6 @@
+/usr/bin/ld: main.o: in function `main':
+main.cpp:(.text+0x13): undefined reference to `add(int, int)'
+collect2: error: ld returned 1 exit status
+
+
+This happens because the function referenced (add) is defined in math.cpp. Since the file isn't linked, the reference to the function is not defined.
